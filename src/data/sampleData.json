@@ -1,0 +1,63 @@
+{
+  "kpis": [
+    {
+      "id": "revenue",
+      "title": "Total Revenue",
+      "value": 4250000,
+      "previousValue": 3890000,
+      "format": "currency",
+      "trend": "up",
+      "change": 9.3
+    },
+    {
+      "id": "expenses",
+      "title": "Total Expenses",
+      "value": 3180000,
+      "previousValue": 3420000,
+      "format": "currency",
+      "trend": "up",
+      "change": -7.0
+    },
+    {
+      "id": "netIncome",
+      "title": "Net Income",
+      "value": 1070000,
+      "previousValue": 470000,
+      "format": "currency",
+      "trend": "up",
+      "change": 127.7
+    },
+    {
+      "id": "grossMargin",
+      "title": "Gross Margin",
+      "value": 25.18,
+      "previousValue": 12.08,
+      "format": "percentage",
+      "trend": "up",
+      "change": 13.1
+    }
+  ],
+  "chartData": {
+    "entityRevenue": [
+      { "entity": "PCH", "current": 1650000, "previous": 1520000 },
+      { "entity": "CHA", "current": 1420000, "previous": 1310000 },
+      { "entity": "CLE", "current": 1180000, "previous": 1060000 }
+    ],
+    "entityExpenses": [
+      { "entity": "PCH", "current": 1240000, "previous": 1330000 },
+      { "entity": "CHA", "current": 1020000, "previous": 1150000 },
+      { "entity": "CLE", "current": 920000, "previous": 940000 }
+    ],
+    "profitability": [
+      { "entity": "PCH", "grossMargin": 24.8, "netMargin": 24.8 },
+      { "entity": "CHA", "grossMargin": 28.2, "netMargin": 28.2 },
+      { "entity": "CLE", "grossMargin": 22.0, "netMargin": 22.0 }
+    ],
+    "accountClasses": [
+      { "name": "Revenue", "value": 4250000, "color": "hsl(142, 76%, 36%)" },
+      { "name": "Expense", "value": 3180000, "color": "hsl(0, 84%, 60%)" },
+      { "name": "Assets", "value": 2850000, "color": "hsl(210, 95%, 35%)" },
+      { "name": "Liabilities", "value": 1650000, "color": "hsl(43, 96%, 56%)" }
+    ]
+  }
+}

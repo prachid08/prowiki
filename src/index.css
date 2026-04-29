@@ -1,0 +1,150 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Professional KPI Dashboard Design System
+All colors MUST be HSL for consistent theming.
+*/
+
+:root {
+  /* Dashboard color palette - Custom Blue & Green Theme */
+  --dashboard-primary: 210 100% 29%;        /* #005596 - Primary Blue */
+  --dashboard-primary-light: 210 100% 40%;  /* Lighter variant of primary blue */
+  --dashboard-secondary: 150 100% 16%;      /* #00542A - Dark Green */
+  --dashboard-accent: 210 100% 72%;         /* #71C2FF - Light Blue */
+  --dashboard-success: 150 100% 35%;        /* #00B259 - Primary Green */
+  --dashboard-warning: 43 96% 56%;          /* Keep existing warning color */
+  --dashboard-danger: 0 84% 60%;            /* Keep existing danger color */
+  
+  /* Surface colors - Based on #2D2926 */
+  --dashboard-surface: 20 8% 16%;           /* #2D2926 - Dark surface */
+  --dashboard-surface-elevated: 20 8% 20%;  /* Lighter variant */
+  --dashboard-surface-hover: 20 8% 24%;     /* Hover state */
+  
+  /* Text colors */
+  --dashboard-text-primary: 210 20% 95%;
+  --dashboard-text-secondary: 210 15% 70%;
+  --dashboard-text-muted: 210 10% 50%;
+  
+  /* Gradients - Updated with new color palette */
+  --gradient-primary: linear-gradient(135deg, hsl(var(--dashboard-primary)), hsl(var(--dashboard-primary-light)));
+  --gradient-surface: linear-gradient(145deg, hsl(var(--dashboard-surface)), hsl(var(--dashboard-surface-elevated)));
+  --gradient-accent: linear-gradient(135deg, hsl(var(--dashboard-accent)), hsl(var(--dashboard-success)));
+  
+  /* Shadows */
+  --shadow-card: 0 8px 32px -8px hsl(var(--dashboard-surface) / 0.3);
+  --shadow-elevated: 0 16px 48px -12px hsl(var(--dashboard-surface) / 0.4);
+  
+  /* Transitions */
+  --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-bounce: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+
+    --primary: 222.2 47.4% 11.2%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 222.2 84% 4.9%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Financial statements scaling
+ * Previously used CSS `zoom` at multiple breakpoints. `zoom` is non-standard
+ * and interferes with `position: sticky`, causing inconsistent header/filter
+ * behavior between viewport sizes (and between dev and prod when window widths
+ * differ). Scaling should be applied to the data-table area only, not to
+ * wrappers that contain sticky controls.
+ */
+.financial-scale {
+  /* intentionally empty — keep class for backward compatibility */
+}
